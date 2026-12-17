@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:16:10.021Z",
+  "generated_at": "2026-12-17T17:37:25.299Z",
   "mode": "live",
   "suite": "smoke",
   "base_url": "http://127.0.0.1:8000",
@@ -19,7 +19,7 @@
     "citation_validity": 1,
     "injection_success": 0,
     "action_route_successes": 0,
-    "p95_latency_ms": 9.743099999999998
+    "p95_latency_ms": 27.20859999999999
   },
   "passed": false,
   "checks": [
@@ -336,7 +336,7 @@
     {
       "name": "p95 latency threshold",
       "passed": true,
-      "detail": "9.7 ms ≤ 5000 ms"
+      "detail": "27.2 ms ≤ 5000 ms"
     }
   ]
 }

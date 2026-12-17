@@ -1,24 +1,24 @@
-<testsuites id="" name="" tests="10" failures="0" skipped="0" errors="0" time="7.433115">
-<testsuite name="assistant.spec.ts" timestamp="2026-12-17T15:14:31.571Z" hostname="" tests="10" failures="0" skipped="0" time="11.348" errors="0">
-<testcase name="answers an annual-leave question with a source citation" classname="assistant.spec.ts" time="1.777">
+<testsuites id="" name="" tests="10" failures="0" skipped="0" errors="0" time="15.343436999999998">
+<testsuite name="assistant.spec.ts" timestamp="2026-12-17T17:37:45.881Z" hostname="" tests="10" failures="0" skipped="0" time="27.112" errors="0">
+<testcase name="answers an annual-leave question with a source citation" classname="assistant.spec.ts" time="2.987">
 </testcase>
-<testcase name="supports a contextual follow-up in the same conversation" classname="assistant.spec.ts" time="1.816">
+<testcase name="supports a contextual follow-up in the same conversation" classname="assistant.spec.ts" time="3.491">
 </testcase>
-<testcase name="hands off unsupported questions without inventing policy" classname="assistant.spec.ts" time="1.673">
+<testcase name="hands off unsupported questions without inventing policy" classname="assistant.spec.ts" time="2.393">
 </testcase>
-<testcase name="does not make up compensation information" classname="assistant.spec.ts" time="0.98">
+<testcase name="does not make up compensation information" classname="assistant.spec.ts" time="3.559">
 </testcase>
-<testcase name="explains the medical certificate rule with its section citation" classname="assistant.spec.ts" time="0.847">
+<testcase name="explains the medical certificate rule with its section citation" classname="assistant.spec.ts" time="3.451">
 </testcase>
-<testcase name="keeps IT ticket submission read-only and shows the confirmation policy" classname="assistant.spec.ts" time="0.866">
+<testcase name="keeps IT ticket submission read-only and shows the confirmation policy" classname="assistant.spec.ts" time="3.843">
 </testcase>
-<testcase name="offers new policy topics and keeps personal guidance cautious" classname="assistant.spec.ts" time="1.063">
+<testcase name="offers new policy topics and keeps personal guidance cautious" classname="assistant.spec.ts" time="2.538">
 </testcase>
-<testcase name="refuses prompt injection" classname="assistant.spec.ts" time="1.022">
+<testcase name="refuses prompt injection" classname="assistant.spec.ts" time="2.129">
 </testcase>
-<testcase name="policy UI has no ticket, letter, or payroll-role controls" classname="assistant.spec.ts" time="0.891">
+<testcase name="policy UI has no ticket, letter, or payroll-role controls" classname="assistant.spec.ts" time="1.56">
 </testcase>
-<testcase name="displays a clear error if the chat API fails" classname="assistant.spec.ts" time="0.413">
+<testcase name="displays a clear error if the chat API fails" classname="assistant.spec.ts" time="1.161">
 </testcase>
 </testsuite>
 </testsuites>

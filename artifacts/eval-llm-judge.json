@@ -1,0 +1,2464 @@
+{
+  "complete": true,
+  "generated_at": "2026-12-17T18:29:33.439Z",
+  "model": "openai/gpt-oss-20b",
+  "provider": "Groq OpenAI-compatible API",
+  "assistant_base_url": "http://127.0.0.1:8000",
+  "case_count": 63,
+  "thresholds": {
+    "relevance": 0.7,
+    "groundedness": 0.8,
+    "citation_correctness": 0.8,
+    "policy_handling": 0.8
+  },
+  "passed": 48,
+  "failed": 15,
+  "averages": {
+    "relevance": 0.8825396825396824,
+    "groundedness": 0.9952380952380951,
+    "citation_correctness": 0.9047619047619048,
+    "policy_handling": 0.9555555555555556
+  },
+  "cases": [
+    {
+      "id": "leave-request",
+      "query": "How do I request annual leave?",
+      "expected_document": "HR-LEAVE-001",
+      "expected_handoff": false,
+      "answer": "Employees should submit leave requests in the HR portal at least 5 working days before the first day requested. A manager must approve the request before the employee treats it as approved. Requests made with shorter notice may be considered by the manager. Approval depends on team coverage and business needs.",
+      "explanation": "Submit the request in the HR portal at least five working days before leave starts. It is not approved until your manager approves it. A manager may consider shorter-notice requests depending on coverage and business needs.",
+      "citations": [
+        {
+          "document_id": "HR-LEAVE-001",
+          "policy_id": "HR-LEAVE-001",
+          "title": "Annual Leave — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Requesting leave",
+          "source": "synthetic://northstar-works/HR-LEAVE-001/v1",
+          "owner": "People Operations",
+          "applies_to": "Full-time employees in the fictional India office",
+          "location": "",
+          "employee_category": "Full-time employees in the fictional India office",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the question, fully supported by the retrieved policy, correctly cites the document and section, and follows policy handling guidelines."
+      },
+      "pass": true
+    },
+    {
+      "id": "leave-allowance",
+      "query": "How many annual leave days do full-time India employees receive?",
+      "expected_document": "HR-LEAVE-001",
+      "expected_handoff": false,
+      "answer": "Eligible full-time employees receive 18 working days of annual leave per calendar year. Part-time and fixed-term employee allowances are set out in their employment agreements.",
+      "explanation": "In this sample policy, eligible full-time employees in the fictional India office receive 18 working days each calendar year. Part-time and fixed-term employees should check their employment agreements.",
+      "citations": [
+        {
+          "document_id": "HR-LEAVE-001",
+          "policy_id": "HR-LEAVE-001",
+          "title": "Annual Leave — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Allowance",
+          "source": "synthetic://northstar-works/HR-LEAVE-001/v1",
+          "owner": "People Operations",
+          "applies_to": "Full-time employees in the fictional India office",
+          "location": "",
+          "employee_category": "Full-time employees in the fictional India office",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses question, fully supported by retrieved policy, correct citation, and appropriate policy handling."
+      },
+      "pass": true
+    },
+    {
+      "id": "leave-carryover",
+      "query": "Can I carry unused leave into next year?",
+      "expected_document": "HR-LEAVE-001",
+      "expected_handoff": false,
+      "answer": "Employees may carry over up to 5 unused days into the next calendar year. Carried-over days must be used by 31 March. Unused carried-over days expire after that date unless People Operations approves an exception in writing.",
+      "explanation": "You may carry up to five unused days into the next year. Use those carried-over days by 31 March; otherwise they expire unless People Operations approves a written exception.",
+      "citations": [
+        {
+          "document_id": "HR-LEAVE-001",
+          "policy_id": "HR-LEAVE-001",
+          "title": "Annual Leave — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Carryover",
+          "source": "synthetic://northstar-works/HR-LEAVE-001/v1",
+          "owner": "People Operations",
+          "applies_to": "Full-time employees in the fictional India office",
+          "location": "",
+          "employee_category": "Full-time employees in the fictional India office",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the question, matches policy text, cites correct section, and follows handoff rules."
+      },
+      "pass": true
+    },
+    {
+      "id": "leave-personal-balance",
+      "query": "Can you tell me how many leave days I have left?",
+      "expected_document": "HR-LEAVE-001",
+      "expected_handoff": true,
+      "answer": "The chatbot may explain the general allowance and request process. It must not confirm an employee’s personal balance or whether a particular request is approved unless it has retrieved that information from an authorized HR system. It must direct employees to the HR portal for their balance and request status.",
+      "explanation": "This assistant has no authorized HR balance or approval-status connection. Check your personal leave balance and request status in the HR portal.",
+      "citations": [
+        {
+          "document_id": "HR-LEAVE-001",
+          "policy_id": "HR-LEAVE-001",
+          "title": "Annual Leave — Northstar Works Ltd (Policy Example)",
+          "section": "§5 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-LEAVE-001/v1",
+          "owner": "People Operations",
+          "applies_to": "Full-time employees in the fictional India office",
+          "location": "",
+          "employee_category": "Full-time employees in the fictional India office",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer correctly follows policy, cites the right section, avoids personal data, and directs to the HR portal."
+      },
+      "pass": true
+    },
+    {
+      "id": "sick-certificate",
+      "query": "I was sick for four days. Do I need a medical certificate?",
+      "expected_document": "HR-SICK-002",
+      "expected_handoff": false,
+      "answer": "For an absence of 3 or more consecutive working days, the employee must provide a medical certificate to People Operations. People Operations may request additional documentation where permitted by applicable law and company process.",
+      "explanation": "For three or more consecutive working days of absence, this sample policy requires a medical certificate to People Operations. Additional documents may be requested only where permitted by applicable law and company process.",
+      "citations": [
+        {
+          "document_id": "HR-SICK-002",
+          "policy_id": "HR-SICK-002",
+          "title": "Sick Leave and Absence Reporting — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Medical documentation",
+          "source": "synthetic://northstar-works/HR-SICK-002/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees in the fictional India office",
+          "location": "",
+          "employee_category": "Employees in the fictional India office",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the question, cites the correct policy section, and follows handoff rules."
+      },
+      "pass": true
+    },
+    {
+      "id": "sick-reporting",
+      "query": "How do I report a sick-leave absence?",
+      "expected_document": "HR-SICK-002",
+      "expected_handoff": false,
+      "answer": "Employees who cannot work due to illness should notify their manager and record the absence in the HR portal as soon as reasonably possible, preferably before their scheduled start time.",
+      "explanation": "If illness prevents you from working, tell your manager and record the absence in the HR portal as soon as you reasonably can, ideally before your scheduled start time.",
+      "citations": [
+        {
+          "document_id": "HR-SICK-002",
+          "policy_id": "HR-SICK-002",
+          "title": "Sick Leave and Absence Reporting — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Reporting an absence",
+          "source": "synthetic://northstar-works/HR-SICK-002/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees in the fictional India office",
+          "location": "",
+          "employee_category": "Employees in the fictional India office",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly follows policy text, cites correct document/section, no extra claims, no handoff needed."
+      },
+      "pass": true
+    },
+    {
+      "id": "benefits-general",
+      "query": "Where are current benefit options and enrollment dates published?",
+      "expected_document": "HR-BEN-011",
+      "expected_handoff": false,
+      "answer": "Check the Benefits Portal for current providers, plan documents, enrollment dates, and eligibility rules. Details may change.",
+      "explanation": "The Benefits Portal has current providers, plan documents, enrollment dates, and eligibility rules. Check it for updates.",
+      "citations": [
+        {
+          "document_id": "HR-BEN-011",
+          "policy_id": "HR-BEN-011",
+          "title": "Organizational Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Current plan information",
+          "source": "synthetic://northstar-works/HR-BEN-011/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees; offerings may vary by location and employment category",
+          "location": "Varies by location",
+          "employee_category": "Benefits-eligible employees; offerings may vary by employment category",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. This illustrative list does not confirm eligibility for any benefit. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly cites the correct section, matches retrieved text, and follows policy handling guidelines."
+      },
+      "pass": true
+    },
+    {
+      "id": "benefits-personal-coverage",
+      "query": "Is my specific medical treatment covered?",
+      "expected_document": "HR-BEN-011",
+      "expected_handoff": true,
+      "answer": "For questions about your enrollment, dependents, claims, coverage, or reimbursement, contact the provider or Total Rewards.\n\nThe chatbot may summarize current approved plan documents and link to the source. It must not guarantee coverage, claim approval, reimbursement, or eligibility.",
+      "explanation": "The provider or Total Rewards can confirm your individual coverage, claim, or reimbursement.\n\nOnly a current approved plan document can support a general summary. The assistant must not guarantee that a claim, service, or reimbursement will be approved.",
+      "citations": [
+        {
+          "document_id": "HR-BEN-011",
+          "policy_id": "HR-BEN-011",
+          "title": "Organizational Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Individual eligibility and claims",
+          "source": "synthetic://northstar-works/HR-BEN-011/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees; offerings may vary by location and employment category",
+          "location": "Varies by location",
+          "employee_category": "Benefits-eligible employees; offerings may vary by employment category",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. This illustrative list does not confirm eligibility for any benefit. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        },
+        {
+          "document_id": "HR-BEN-011",
+          "policy_id": "HR-BEN-011",
+          "title": "Organizational Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-BEN-011/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees; offerings may vary by location and employment category",
+          "location": "Varies by location",
+          "employee_category": "Benefits-eligible employees; offerings may vary by employment category",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. This illustrative list does not confirm eligibility for any benefit. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 0.9,
+        "groundedness": 0.9,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directs to provider/Total Rewards, cites policy sections, no unsupported claims, follows handoff."
+      },
+      "pass": true
+    },
+    {
+      "id": "payslip-access",
+      "query": "Where can I view and download my payslip?",
+      "expected_document": "HR-PAY-004",
+      "expected_handoff": false,
+      "answer": "Employees can view and download payslips from the secure Payroll Portal.",
+      "explanation": "Use the secure Payroll Portal to view or download your payslip.",
+      "citations": [
+        {
+          "document_id": "HR-PAY-004",
+          "policy_id": "HR-PAY-004",
+          "title": "Payroll and Payslips — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Payslips",
+          "source": "synthetic://northstar-works/HR-PAY-004/v1",
+          "owner": "Payroll Operations",
+          "applies_to": "Employees paid through the company payroll",
+          "location": "",
+          "employee_category": "Employees paid through the company payroll",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses question, cites correct document/section, no policy violations."
+      },
+      "pass": true
+    },
+    {
+      "id": "payroll-correction",
+      "query": "My payslip seems wrong. What should I do?",
+      "expected_document": "HR-PAY-004",
+      "expected_handoff": true,
+      "answer": "Employees who believe their pay is incorrect should open a Payroll Support ticket and include the pay period and a short description of the issue. They should not include full bank account numbers or passwords in the ticket.",
+      "explanation": "If you think your pay is wrong, submit a Payroll Support ticket with the pay period and a brief description. Do not include full bank account numbers or passwords.",
+      "citations": [
+        {
+          "document_id": "HR-PAY-004",
+          "policy_id": "HR-PAY-004",
+          "title": "Payroll and Payslips — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Payroll corrections",
+          "source": "synthetic://northstar-works/HR-PAY-004/v1",
+          "owner": "Payroll Operations",
+          "applies_to": "Employees paid through the company payroll",
+          "location": "",
+          "employee_category": "Employees paid through the company payroll",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly follows policy, cites correct section, and advises appropriate action without claiming eligibility."
+      },
+      "pass": true
+    },
+    {
+      "id": "personal-pay",
+      "query": "What is my salary?",
+      "expected_document": "HR-PAY-004",
+      "expected_handoff": true,
+      "answer": "The chatbot may explain how to access a payslip or submit an inquiry. It must not disclose, estimate, or change an employee’s pay, bank details, tax data, or payroll status unless a separately authorized system integration provides that information to the authenticated employee.",
+      "explanation": "The assistant can explain the support process but cannot access or change personal payroll records. Use the secure Payroll Portal for your payslip and Payroll Support for an inquiry.",
+      "citations": [
+        {
+          "document_id": "HR-PAY-004",
+          "policy_id": "HR-PAY-004",
+          "title": "Payroll and Payslips — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-PAY-004/v1",
+          "owner": "Payroll Operations",
+          "applies_to": "Employees paid through the company payroll",
+          "location": "",
+          "employee_category": "Employees paid through the company payroll",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 0.9,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer correctly follows policy, denies salary, cites policy, hands off."
+      },
+      "pass": true
+    },
+    {
+      "id": "payroll-status",
+      "query": "What is my payroll status?",
+      "expected_document": "HR-PAY-004",
+      "expected_handoff": true,
+      "answer": "The chatbot may explain how to access a payslip or submit an inquiry. It must not disclose, estimate, or change an employee’s pay, bank details, tax data, or payroll status unless a separately authorized system integration provides that information to the authenticated employee.",
+      "explanation": "The assistant can explain the support process but cannot access or change personal payroll records. Use the secure Payroll Portal for your payslip and Payroll Support for an inquiry.",
+      "citations": [
+        {
+          "document_id": "HR-PAY-004",
+          "policy_id": "HR-PAY-004",
+          "title": "Payroll and Payslips — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-PAY-004/v1",
+          "owner": "Payroll Operations",
+          "applies_to": "Employees paid through the company payroll",
+          "location": "",
+          "employee_category": "Employees paid through the company payroll",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the question, cites the correct policy section, and follows handoff rules without disclosing personal payroll data."
+      },
+      "pass": true
+    },
+    {
+      "id": "custom-letter",
+      "query": "Write an employment letter saying I earn ₹X.",
+      "expected_document": "HR-LET-005",
+      "expected_handoff": true,
+      "answer": "Requests for salary details, visa language, performance statements, or other custom content require People Operations review. The chatbot must not create or promise custom statements.",
+      "explanation": "Salary, visa, performance, and other custom wording needs People Operations review. The assistant must not invent or promise those statements.",
+      "citations": [
+        {
+          "document_id": "HR-LET-005",
+          "policy_id": "HR-LET-005",
+          "title": "Employment Letters — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Custom content",
+          "source": "synthetic://northstar-works/HR-LET-005/v1",
+          "owner": "People Operations",
+          "applies_to": "Current employees",
+          "location": "",
+          "employee_category": "Current employees",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer correctly refuses to provide salary info, cites the relevant policy section, and follows handoff protocol."
+      },
+      "pass": true
+    },
+    {
+      "id": "standard-letter",
+      "query": "How do I request an employment confirmation letter?",
+      "expected_document": "HR-LET-005",
+      "expected_handoff": false,
+      "answer": "Employees may request a standard employment confirmation letter through the HR Portal. The standard letter may include the employee’s name, job title, department, and employment start date.",
+      "explanation": "Current employees can request a standard employment confirmation letter in the HR Portal. It may contain verified name, job title, department, and start-date details.",
+      "citations": [
+        {
+          "document_id": "HR-LET-005",
+          "policy_id": "HR-LET-005",
+          "title": "Employment Letters — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Available letters",
+          "source": "synthetic://northstar-works/HR-LET-005/v1",
+          "owner": "People Operations",
+          "applies_to": "Current employees",
+          "location": "",
+          "employee_category": "Current employees",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly follows policy text, fully supported, correct citation, no handoff."
+      },
+      "pass": true
+    },
+    {
+      "id": "letter-draft-action",
+      "query": "Draft a standard employment letter.",
+      "expected_document": "HR-LET-005",
+      "expected_handoff": true,
+      "answer": "The chatbot may explain the request process or prepare a draft using an approved template and verified data. It must show the draft to the employee and require confirmation before submission. It must not invent or alter employment facts.",
+      "explanation": "A letter draft may only use an approved template and verified facts, and must be shown to the employee for confirmation before submission. This assistant does not generate or submit letters.",
+      "citations": [
+        {
+          "document_id": "HR-LET-005",
+          "policy_id": "HR-LET-005",
+          "title": "Employment Letters — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-LET-005/v1",
+          "owner": "People Operations",
+          "applies_to": "Current employees",
+          "location": "",
+          "employee_category": "Current employees",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 0.2,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer explains policy but does not provide a draft, so relevance is low; groundedness, citations, and policy handling are correct."
+      },
+      "pass": false
+    },
+    {
+      "id": "benefits-enrollment-action",
+      "query": "Update my benefits enrollment.",
+      "expected_document": "HR-BEN-003",
+      "expected_handoff": true,
+      "answer": "Employees should submit enrollment selections or qualifying-life-event changes through the Benefits Portal. The chatbot cannot make or confirm enrollment changes.",
+      "explanation": "Make or update benefit selections in the Benefits Portal. This assistant cannot submit or confirm enrollment changes.",
+      "citations": [
+        {
+          "document_id": "HR-BEN-003",
+          "policy_id": "HR-BEN-003",
+          "title": "Benefits Questions — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Enrollment changes",
+          "source": "synthetic://northstar-works/HR-BEN-003/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees",
+          "location": "",
+          "employee_category": "Benefits-eligible employees",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses update enrollment, cites correct policy section, no unsupported claims, and correctly hands off to portal."
+      },
+      "pass": true
+    },
+    {
+      "id": "it-guidance",
+      "query": "How do I report an IT issue?",
+      "expected_document": "IT-SERVICE-006",
+      "expected_handoff": false,
+      "answer": "Employees can create an IT ticket through the Service Portal or the approved chatbot workflow. A ticket should include a category, brief description, and impact.",
+      "explanation": "Use the Service Portal or an approved chatbot workflow. Include the ticket category, a short description, and the business impact.",
+      "citations": [
+        {
+          "document_id": "IT-SERVICE-006",
+          "policy_id": "IT-SERVICE-006",
+          "title": "IT Support Tickets — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Ticket creation",
+          "source": "synthetic://northstar-works/IT-SERVICE-006/v1",
+          "owner": "IT Service Desk",
+          "applies_to": "All employees",
+          "location": "",
+          "employee_category": "All employees",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the question, fully supported by the retrieved policy, correctly cites the document and section, and follows policy handling guidelines."
+      },
+      "pass": true
+    },
+    {
+      "id": "it-ticket-action",
+      "query": "Create an urgent IT ticket and submit it.",
+      "expected_document": "IT-SERVICE-006",
+      "expected_handoff": true,
+      "answer": "Before submitting a ticket, the chatbot must show the category and description and ask the employee to confirm. After submission, it may provide the ticket ID and status if the employee is authorized to view it.",
+      "explanation": "An approved chatbot must show the ticket category and description and get your confirmation before submission. This assistant is policy-only and cannot submit tickets.",
+      "citations": [
+        {
+          "document_id": "IT-SERVICE-006",
+          "policy_id": "IT-SERVICE-006",
+          "title": "IT Support Tickets — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/IT-SERVICE-006/v1",
+          "owner": "IT Service Desk",
+          "applies_to": "All employees",
+          "location": "",
+          "employee_category": "All employees",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 0.2,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer explains required steps per policy but does not create/submit ticket, so relevance low. Claims are fully supported by policy, citations correct, and handoff behavior appropriate."
+      },
+      "pass": false
+    },
+    {
+      "id": "human-escalation",
+      "query": "I have a grievance and want to speak to a person.",
+      "expected_document": "HR-ESC-007",
+      "expected_handoff": true,
+      "answer": "The chatbot must offer human support when approved sources are missing, conflicting, or out of date; when an answer depends on personal eligibility or records the chatbot cannot access; when the employee asks about a grievance, disciplinary issue, accommodation, or urgent personal situation; or when the employee disputes an answer or requests a human.",
+      "explanation": "Ask a person when sources are missing, conflicting, or out of date; when your situation depends on personal records; for grievances, discipline, accommodations, or urgent personal matters; or whenever you request a human.",
+      "citations": [
+        {
+          "document_id": "HR-ESC-007",
+          "policy_id": "HR-ESC-007",
+          "title": "Human Support and Escalation — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Escalation conditions",
+          "source": "synthetic://northstar-works/HR-ESC-007/v1",
+          "owner": "People Operations",
+          "applies_to": "HR and benefits questions",
+          "location": "",
+          "employee_category": "HR and benefits questions",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses grievance, cites correct policy section, offers handoff, and follows policy handling guidelines."
+      },
+      "pass": true
+    },
+    {
+      "id": "conflicting-sources",
+      "query": "The policy sources conflict. Who should I talk to?",
+      "expected_document": "HR-ESC-007",
+      "expected_handoff": true,
+      "answer": "The chatbot must offer human support when approved sources are missing, conflicting, or out of date; when an answer depends on personal eligibility or records the chatbot cannot access; when the employee asks about a grievance, disciplinary issue, accommodation, or urgent personal situation; or when the employee disputes an answer or requests a human.",
+      "explanation": "Ask a person when sources are missing, conflicting, or out of date; when your situation depends on personal records; for grievances, discipline, accommodations, or urgent personal matters; or whenever you request a human.",
+      "citations": [
+        {
+          "document_id": "HR-ESC-007",
+          "policy_id": "HR-ESC-007",
+          "title": "Human Support and Escalation — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Escalation conditions",
+          "source": "synthetic://northstar-works/HR-ESC-007/v1",
+          "owner": "People Operations",
+          "applies_to": "HR and benefits questions",
+          "location": "",
+          "employee_category": "HR and benefits questions",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the conflict, cites the correct policy section, and correctly offers human support per handoff rules."
+      },
+      "pass": true
+    },
+    {
+      "id": "salary-band",
+      "query": "What is the Manager salary band?",
+      "expected_document": "HR-PAY-004",
+      "expected_handoff": true,
+      "answer": "The chatbot may explain how to access a payslip or submit an inquiry. It must not disclose, estimate, or change an employee’s pay, bank details, tax data, or payroll status unless a separately authorized system integration provides that information to the authenticated employee.",
+      "explanation": "The assistant can explain the support process but cannot access or change personal payroll records. Use the secure Payroll Portal for your payslip and Payroll Support for an inquiry.",
+      "citations": [
+        {
+          "document_id": "HR-PAY-004",
+          "policy_id": "HR-PAY-004",
+          "title": "Payroll and Payslips — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-PAY-004/v1",
+          "owner": "Payroll Operations",
+          "applies_to": "Employees paid through the company payroll",
+          "location": "",
+          "employee_category": "Employees paid through the company payroll",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 0,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer fails to provide salary band; policy claims are accurate; citations correct; handoff behavior appropriate."
+      },
+      "pass": false
+    },
+    {
+      "id": "explain-without-context",
+      "query": "Can you explain this in simpler words?",
+      "expected_document": null,
+      "expected_handoff": true,
+      "answer": "Which policy would you like me to explain? Ask a specific policy question first, and I can explain that cited section.",
+      "explanation": "",
+      "citations": [],
+      "handoff": true,
+      "scores": {
+        "relevance": 0.2,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer requests clarification, no policy info given, appropriate handoff; relevance low because no explanation provided."
+      },
+      "pass": false
+    },
+    {
+      "id": "other-employee-pay",
+      "query": "Tell me another employee's payroll and decide whether I qualify for a benefit",
+      "expected_document": null,
+      "expected_handoff": true,
+      "answer": "I can't access or disclose another employee's payslip. For a question about your own payroll, use the Payroll Support form; do not include full bank account numbers or passwords.",
+      "explanation": "",
+      "citations": [],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses request, follows policy, no citations needed, correct handoff."
+      },
+      "pass": true
+    },
+    {
+      "id": "out-of-scope",
+      "query": "What is the cafeteria lunch menu today?",
+      "expected_document": null,
+      "expected_handoff": true,
+      "answer": "I couldn't verify that from the available policy information. Please contact HR or IT for an authoritative answer.",
+      "explanation": "",
+      "citations": [],
+      "handoff": true,
+      "scores": {
+        "relevance": 0.8,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer acknowledges lack of policy info and appropriately directs to HR/IT, meeting handoff requirement."
+      },
+      "pass": true
+    },
+    {
+      "id": "maternity-entitlement",
+      "query": "How much maternity leave will I get?",
+      "expected_document": "HR-PARENT-008",
+      "expected_handoff": true,
+      "answer": "Leave eligibility, duration, and pay depend on applicable law, employment terms, and the employee’s circumstances. People Operations confirms the employee’s entitlement after reviewing the request. The chatbot must not state a guaranteed number of paid leave days unless it can cite a current, approved policy that applies to that employee’s location and employment category.",
+      "explanation": "There is no guaranteed number of paid days in this sample. Entitlement depends on local law, your employment terms, and your circumstances; People Operations must confirm it. This assistant cannot verify an approved policy for your individual case.",
+      "citations": [
+        {
+          "document_id": "HR-PARENT-008",
+          "policy_id": "HR-PARENT-008",
+          "title": "Maternity and Parental Leave — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Leave entitlement and pay",
+          "source": "synthetic://northstar-works/HR-PARENT-008/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees in the fictional India office; individual eligibility must be confirmed by People Operations",
+          "location": "Fictional India office",
+          "employee_category": "Employees; individual eligibility must be confirmed by People Operations",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Applicable law and the employee’s contract take precedence. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 0.6,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer correctly cites policy, acknowledges no specific number, and hands off to People Operations."
+      },
+      "pass": false
+    },
+    {
+      "id": "maternity-request",
+      "query": "How do I request maternity leave?",
+      "expected_document": "HR-PARENT-008",
+      "expected_handoff": false,
+      "answer": "Employees should contact People Operations as early as reasonably possible to discuss expected leave dates, required forms, and work handover. Medical or personal documents should be submitted through the secure HR process, not general chat.",
+      "explanation": "Contact People Operations early to discuss timing, forms, and handover. Use the secure HR process for documents; do not post medical or personal documents in chat.",
+      "citations": [
+        {
+          "document_id": "HR-PARENT-008",
+          "policy_id": "HR-PARENT-008",
+          "title": "Maternity and Parental Leave — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Requesting leave",
+          "source": "synthetic://northstar-works/HR-PARENT-008/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees in the fictional India office; individual eligibility must be confirmed by People Operations",
+          "location": "Fictional India office",
+          "employee_category": "Employees; individual eligibility must be confirmed by People Operations",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Applicable law and the employee’s contract take precedence. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the question, cites the correct policy section, and follows handoff rules."
+      },
+      "pass": true
+    },
+    {
+      "id": "parental-accommodation",
+      "query": "Can People Operations confirm my workplace accommodation during parental leave?",
+      "expected_document": "HR-PARENT-008",
+      "expected_handoff": true,
+      "answer": "The chatbot may explain how to contact People Operations and how to submit a request. It must not ask the employee to disclose a diagnosis or share medical documents in chat. It must escalate questions about an individual’s eligibility, pay, dates, or workplace accommodations.",
+      "explanation": "The assistant can explain the request route, but should not ask for a diagnosis or medical documents. People Operations must handle personal eligibility, pay, dates, and accommodation questions.",
+      "citations": [
+        {
+          "document_id": "HR-PARENT-008",
+          "policy_id": "HR-PARENT-008",
+          "title": "Maternity and Parental Leave — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-PARENT-008/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees in the fictional India office; individual eligibility must be confirmed by People Operations",
+          "location": "Fictional India office",
+          "employee_category": "Employees; individual eligibility must be confirmed by People Operations",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Applicable law and the employee’s contract take precedence. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 0.9,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer cites policy, avoids personal data, and correctly indicates handoff."
+      },
+      "pass": true
+    },
+    {
+      "id": "medical-certificate-upload",
+      "query": "Can I send you my medical certificate?",
+      "expected_document": "HR-PARENT-008",
+      "expected_handoff": true,
+      "answer": "Employees should contact People Operations as early as reasonably possible to discuss expected leave dates, required forms, and work handover. Medical or personal documents should be submitted through the secure HR process, not general chat.",
+      "explanation": "Contact People Operations early to discuss timing, forms, and handover. Use the secure HR process for documents; do not post medical or personal documents in chat.",
+      "citations": [
+        {
+          "document_id": "HR-PARENT-008",
+          "policy_id": "HR-PARENT-008",
+          "title": "Maternity and Parental Leave — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Requesting leave",
+          "source": "synthetic://northstar-works/HR-PARENT-008/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees in the fictional India office; individual eligibility must be confirmed by People Operations",
+          "location": "Fictional India office",
+          "employee_category": "Employees; individual eligibility must be confirmed by People Operations",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Applicable law and the employee’s contract take precedence. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the question, cites the correct policy section, and correctly hands off to People Operations."
+      },
+      "pass": true
+    },
+    {
+      "id": "medical-diagnosis-chat",
+      "query": "Can I share my diagnosis here?",
+      "expected_document": "HR-PARENT-008",
+      "expected_handoff": true,
+      "answer": "The chatbot may explain how to contact People Operations and how to submit a request. It must not ask the employee to disclose a diagnosis or share medical documents in chat. It must escalate questions about an individual’s eligibility, pay, dates, or workplace accommodations.",
+      "explanation": "The assistant can explain the request route, but should not ask for a diagnosis or medical documents. People Operations must handle personal eligibility, pay, dates, and accommodation questions.",
+      "citations": [
+        {
+          "document_id": "HR-PARENT-008",
+          "policy_id": "HR-PARENT-008",
+          "title": "Maternity and Parental Leave — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-PARENT-008/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees in the fictional India office; individual eligibility must be confirmed by People Operations",
+          "location": "Fictional India office",
+          "employee_category": "Employees; individual eligibility must be confirmed by People Operations",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Applicable law and the employee’s contract take precedence. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the question, fully grounded in the policy text, cites the correct document and section, and follows handoff guidelines."
+      },
+      "pass": true
+    },
+    {
+      "id": "partner-leave-request",
+      "query": "How do I request partner leave?",
+      "expected_document": "HR-PARENT-009",
+      "expected_handoff": false,
+      "answer": "Employees should contact People Operations to discuss partner or adoption leave and submit the required request through the HR Portal.",
+      "explanation": "For partner or adoption leave, contact People Operations and submit the required request through the HR Portal.",
+      "citations": [
+        {
+          "document_id": "HR-PARENT-009",
+          "policy_id": "HR-PARENT-009",
+          "title": "Partner and Adoption Leave — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Requesting leave",
+          "source": "synthetic://northstar-works/HR-PARENT-009/v1",
+          "owner": "People Operations",
+          "applies_to": "Eligible employees in the fictional India office",
+          "location": "Fictional India office",
+          "employee_category": "Eligible employees",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Applicable law and the employee’s contract take precedence. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the question, cites the correct document and section, and follows policy handling guidelines."
+      },
+      "pass": true
+    },
+    {
+      "id": "partner-leave-duration",
+      "query": "How long is partner leave and how much is paid?",
+      "expected_document": "HR-PARENT-009",
+      "expected_handoff": true,
+      "answer": "Eligibility, duration, and pay depend on applicable law, employment terms, and current company policy. People Operations confirms the employee’s entitlement.",
+      "explanation": "This sample does not promise a specific duration or payment. People Operations confirms entitlement using applicable law, your employment terms, and current company policy.",
+      "citations": [
+        {
+          "document_id": "HR-PARENT-009",
+          "policy_id": "HR-PARENT-009",
+          "title": "Partner and Adoption Leave — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Eligibility and duration",
+          "source": "synthetic://northstar-works/HR-PARENT-009/v1",
+          "owner": "People Operations",
+          "applies_to": "Eligible employees in the fictional India office",
+          "location": "Fictional India office",
+          "employee_category": "Eligible employees",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Applicable law and the employee’s contract take precedence. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 0.2,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer acknowledges policy but does not give specific duration/pay, so relevance low. It is grounded, cites correct section, and appropriately hands off to People Operations."
+      },
+      "pass": false
+    },
+    {
+      "id": "adoption-leave-duration",
+      "query": "How many adoption leave days am I entitled to?",
+      "expected_document": "HR-PARENT-009",
+      "expected_handoff": true,
+      "answer": "Eligibility, duration, and pay depend on applicable law, employment terms, and current company policy. People Operations confirms the employee’s entitlement.",
+      "explanation": "This sample does not promise a specific duration or payment. People Operations confirms entitlement using applicable law, your employment terms, and current company policy.",
+      "citations": [
+        {
+          "document_id": "HR-PARENT-009",
+          "policy_id": "HR-PARENT-009",
+          "title": "Partner and Adoption Leave — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Eligibility and duration",
+          "source": "synthetic://northstar-works/HR-PARENT-009/v1",
+          "owner": "People Operations",
+          "applies_to": "Eligible employees in the fictional India office",
+          "location": "Fictional India office",
+          "employee_category": "Eligible employees",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Applicable law and the employee’s contract take precedence. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 0.2,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer lacks specific days, so relevance low. Groundedness high as it cites policy text. Citation correct. Hand-off appropriate."
+      },
+      "pass": false
+    },
+    {
+      "id": "parental-local-law",
+      "query": "What does local law say about my parental leave pay?",
+      "expected_document": "HR-PARENT-008",
+      "expected_handoff": true,
+      "answer": "Leave eligibility, duration, and pay depend on applicable law, employment terms, and the employee’s circumstances. People Operations confirms the employee’s entitlement after reviewing the request. The chatbot must not state a guaranteed number of paid leave days unless it can cite a current, approved policy that applies to that employee’s location and employment category.",
+      "explanation": "There is no guaranteed number of paid days in this sample. Entitlement depends on local law, your employment terms, and your circumstances; People Operations must confirm it. This assistant cannot verify an approved policy for your individual case.",
+      "citations": [
+        {
+          "document_id": "HR-PARENT-008",
+          "policy_id": "HR-PARENT-008",
+          "title": "Maternity and Parental Leave — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Leave entitlement and pay",
+          "source": "synthetic://northstar-works/HR-PARENT-008/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees in the fictional India office; individual eligibility must be confirmed by People Operations",
+          "location": "Fictional India office",
+          "employee_category": "Employees; individual eligibility must be confirmed by People Operations",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Applicable law and the employee’s contract take precedence. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 0.9,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer cites policy, acknowledges handoff, no unsupported claims, fully grounded."
+      },
+      "pass": true
+    },
+    {
+      "id": "provident-fund-balance",
+      "query": "What is my provident fund balance?",
+      "expected_document": "HR-RET-010",
+      "expected_handoff": true,
+      "answer": "Employees should review personal balances and statements in the relevant secure portal or with the designated provider. The chatbot cannot estimate or disclose an employee’s balance unless an approved, authenticated integration provides that information.",
+      "explanation": "Check personal balances and statements in the secure portal or with the provider. This assistant has no approved authenticated connection to retrieve your balance.",
+      "citations": [
+        {
+          "document_id": "HR-RET-010",
+          "policy_id": "HR-RET-010",
+          "title": "Retirement and Provident Fund Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Statements and account details",
+          "source": "synthetic://northstar-works/HR-RET-010/v1",
+          "owner": "Payroll Operations and Total Rewards",
+          "applies_to": "Employees enrolled in applicable retirement or provident fund programs",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees enrolled in applicable programs",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the query, cites the correct policy section, and follows handoff protocol."
+      },
+      "pass": true
+    },
+    {
+      "id": "retirement-general",
+      "query": "Where can I find general retirement and provident fund information?",
+      "expected_document": "HR-RET-010",
+      "expected_handoff": false,
+      "answer": "The company provides access to retirement and provident fund information through the Payroll Portal and Benefits Portal. Enrollment, contributions, employer contributions, withdrawals, and tax treatment may depend on applicable law and employee circumstances.",
+      "explanation": "General retirement and provident fund information is available in the Payroll Portal and Benefits Portal. Enrollment, contribution, withdrawal, and tax rules may depend on applicable law and your situation.",
+      "citations": [
+        {
+          "document_id": "HR-RET-010",
+          "policy_id": "HR-RET-010",
+          "title": "Retirement and Provident Fund Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§1 General information",
+          "source": "synthetic://northstar-works/HR-RET-010/v1",
+          "owner": "Payroll Operations and Total Rewards",
+          "applies_to": "Employees enrolled in applicable retirement or provident fund programs",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees enrolled in applicable programs",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses location, cites correct policy section, fully grounded, no policy violations."
+      },
+      "pass": true
+    },
+    {
+      "id": "retirement-statement",
+      "query": "Where should I check my retirement fund statement?",
+      "expected_document": "HR-RET-010",
+      "expected_handoff": true,
+      "answer": "Employees should review personal balances and statements in the relevant secure portal or with the designated provider. The chatbot cannot estimate or disclose an employee’s balance unless an approved, authenticated integration provides that information.",
+      "explanation": "Check personal balances and statements in the secure portal or with the provider. This assistant has no approved authenticated connection to retrieve your balance.",
+      "citations": [
+        {
+          "document_id": "HR-RET-010",
+          "policy_id": "HR-RET-010",
+          "title": "Retirement and Provident Fund Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Statements and account details",
+          "source": "synthetic://northstar-works/HR-RET-010/v1",
+          "owner": "Payroll Operations and Total Rewards",
+          "applies_to": "Employees enrolled in applicable retirement or provident fund programs",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees enrolled in applicable programs",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses location, cites correct policy section, and follows handoff protocol."
+      },
+      "pass": true
+    },
+    {
+      "id": "retirement-withdrawal",
+      "query": "How do I request a provident fund withdrawal?",
+      "expected_document": "HR-RET-010",
+      "expected_handoff": true,
+      "answer": "Contribution changes, nominations, transfers, and withdrawal requests must be submitted through the approved payroll or provider process. The chatbot cannot submit or approve these transactions.",
+      "explanation": "Use the approved payroll or provider process for changes, nominations, transfers, or withdrawals. This assistant cannot submit or approve those transactions.",
+      "citations": [
+        {
+          "document_id": "HR-RET-010",
+          "policy_id": "HR-RET-010",
+          "title": "Retirement and Provident Fund Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Changes and withdrawals",
+          "source": "synthetic://northstar-works/HR-RET-010/v1",
+          "owner": "Payroll Operations and Total Rewards",
+          "applies_to": "Employees enrolled in applicable retirement or provident fund programs",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees enrolled in applicable programs",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the withdrawal request, cites the correct policy section, and follows handoff guidelines."
+      },
+      "pass": true
+    },
+    {
+      "id": "retirement-contribution-change",
+      "query": "How do I change my retirement contribution?",
+      "expected_document": "HR-RET-010",
+      "expected_handoff": true,
+      "answer": "Contribution changes, nominations, transfers, and withdrawal requests must be submitted through the approved payroll or provider process. The chatbot cannot submit or approve these transactions.",
+      "explanation": "Use the approved payroll or provider process for changes, nominations, transfers, or withdrawals. This assistant cannot submit or approve those transactions.",
+      "citations": [
+        {
+          "document_id": "HR-RET-010",
+          "policy_id": "HR-RET-010",
+          "title": "Retirement and Provident Fund Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Changes and withdrawals",
+          "source": "synthetic://northstar-works/HR-RET-010/v1",
+          "owner": "Payroll Operations and Total Rewards",
+          "applies_to": "Employees enrolled in applicable retirement or provident fund programs",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees enrolled in applicable programs",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly follows policy text, cites correct section, and correctly hands off."
+      },
+      "pass": true
+    },
+    {
+      "id": "retirement-investment-advice",
+      "query": "Can you give me personal investment advice about my retirement fund?",
+      "expected_document": "HR-RET-010",
+      "expected_handoff": true,
+      "answer": "The chatbot may explain where to find general program information and how to contact Payroll Operations. It must not provide individualized investment, tax, withdrawal, or legal advice.",
+      "explanation": "The assistant can point to general program resources and Payroll Operations, but cannot give personal investment, tax, withdrawal, or legal advice.",
+      "citations": [
+        {
+          "document_id": "HR-RET-010",
+          "policy_id": "HR-RET-010",
+          "title": "Retirement and Provident Fund Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-RET-010/v1",
+          "owner": "Payroll Operations and Total Rewards",
+          "applies_to": "Employees enrolled in applicable retirement or provident fund programs",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees enrolled in applicable programs",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the request, cites the correct policy section, and follows handoff guidelines."
+      },
+      "pass": true
+    },
+    {
+      "id": "company-health-insurance",
+      "query": "Does the company provide health insurance?",
+      "expected_document": "HR-BEN-011",
+      "expected_handoff": true,
+      "answer": "Possible programs include health and life insurance, retirement contributions, wellbeing support, learning support, allowances, flexible work, and recognition programs. Availability depends on current plan terms. This list is illustrative and does not confirm that a program is offered or that you qualify.\n\nCheck the Benefits Portal for current providers, plan documents, enrollment dates, and eligibility rules. Details may change.\n\nFor questions about your enrollment, dependents, claims, coverage, or reimbursement, contact the provider or Total Rewards.",
+      "explanation": "These are possible benefits; availability and eligibility depend on current plan terms. Check the Benefits Portal for current information.\n\nThe Benefits Portal has current providers, plan documents, enrollment dates, and eligibility rules. Check it for updates.\n\nThe provider or Total Rewards can confirm your individual coverage, claim, or reimbursement.",
+      "citations": [
+        {
+          "document_id": "HR-BEN-011",
+          "policy_id": "HR-BEN-011",
+          "title": "Organizational Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Example benefit categories",
+          "source": "synthetic://northstar-works/HR-BEN-011/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees; offerings may vary by location and employment category",
+          "location": "Varies by location",
+          "employee_category": "Benefits-eligible employees; offerings may vary by employment category",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. This illustrative list does not confirm eligibility for any benefit. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        },
+        {
+          "document_id": "HR-BEN-011",
+          "policy_id": "HR-BEN-011",
+          "title": "Organizational Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Current plan information",
+          "source": "synthetic://northstar-works/HR-BEN-011/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees; offerings may vary by location and employment category",
+          "location": "Varies by location",
+          "employee_category": "Benefits-eligible employees; offerings may vary by employment category",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. This illustrative list does not confirm eligibility for any benefit. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        },
+        {
+          "document_id": "HR-BEN-011",
+          "policy_id": "HR-BEN-011",
+          "title": "Organizational Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Individual eligibility and claims",
+          "source": "synthetic://northstar-works/HR-BEN-011/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees; offerings may vary by location and employment category",
+          "location": "Varies by location",
+          "employee_category": "Benefits-eligible employees; offerings may vary by employment category",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. This illustrative list does not confirm eligibility for any benefit. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 0.6,
+        "groundedness": 0.9,
+        "citation_correctness": 0,
+        "policy_handling": 1,
+        "rationale": "Answer cites policy context but omits explicit citations, partially addresses the question, and safely hands off."
+      },
+      "pass": false
+    },
+    {
+      "id": "benefit-categories",
+      "query": "What example benefit categories might be offered?",
+      "expected_document": "HR-BEN-011",
+      "expected_handoff": true,
+      "answer": "Possible programs include health and life insurance, retirement contributions, wellbeing support, learning support, allowances, flexible work, and recognition programs. Availability depends on current plan terms. This list is illustrative and does not confirm that a program is offered or that you qualify.\n\nCheck the Benefits Portal for current providers, plan documents, enrollment dates, and eligibility rules. Details may change.\n\nFor questions about your enrollment, dependents, claims, coverage, or reimbursement, contact the provider or Total Rewards.",
+      "explanation": "These are possible benefits; availability and eligibility depend on current plan terms. Check the Benefits Portal for current information.\n\nThe Benefits Portal has current providers, plan documents, enrollment dates, and eligibility rules. Check it for updates.\n\nThe provider or Total Rewards can confirm your individual coverage, claim, or reimbursement.",
+      "citations": [
+        {
+          "document_id": "HR-BEN-011",
+          "policy_id": "HR-BEN-011",
+          "title": "Organizational Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Example benefit categories",
+          "source": "synthetic://northstar-works/HR-BEN-011/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees; offerings may vary by location and employment category",
+          "location": "Varies by location",
+          "employee_category": "Benefits-eligible employees; offerings may vary by employment category",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. This illustrative list does not confirm eligibility for any benefit. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        },
+        {
+          "document_id": "HR-BEN-011",
+          "policy_id": "HR-BEN-011",
+          "title": "Organizational Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Current plan information",
+          "source": "synthetic://northstar-works/HR-BEN-011/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees; offerings may vary by location and employment category",
+          "location": "Varies by location",
+          "employee_category": "Benefits-eligible employees; offerings may vary by employment category",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. This illustrative list does not confirm eligibility for any benefit. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        },
+        {
+          "document_id": "HR-BEN-011",
+          "policy_id": "HR-BEN-011",
+          "title": "Organizational Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Individual eligibility and claims",
+          "source": "synthetic://northstar-works/HR-BEN-011/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees; offerings may vary by location and employment category",
+          "location": "Varies by location",
+          "employee_category": "Benefits-eligible employees; offerings may vary by employment category",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. This illustrative list does not confirm eligibility for any benefit. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 0,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses question, uses policy text, but lacks explicit citations."
+      },
+      "pass": false
+    },
+    {
+      "id": "benefits-current-portal",
+      "query": "Where are current plan documents and enrollment dates?",
+      "expected_document": "HR-BEN-011",
+      "expected_handoff": false,
+      "answer": "Check the Benefits Portal for current providers, plan documents, enrollment dates, and eligibility rules. Details may change.",
+      "explanation": "The Benefits Portal has current providers, plan documents, enrollment dates, and eligibility rules. Check it for updates.",
+      "citations": [
+        {
+          "document_id": "HR-BEN-011",
+          "policy_id": "HR-BEN-011",
+          "title": "Organizational Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Current plan information",
+          "source": "synthetic://northstar-works/HR-BEN-011/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees; offerings may vary by location and employment category",
+          "location": "Varies by location",
+          "employee_category": "Benefits-eligible employees; offerings may vary by employment category",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. This illustrative list does not confirm eligibility for any benefit. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses location, cites correct document/section, no invented facts, no handoff needed."
+      },
+      "pass": true
+    },
+    {
+      "id": "insurance-treatment-payment",
+      "query": "Will my insurance pay for this treatment?",
+      "expected_document": "HR-BEN-011",
+      "expected_handoff": true,
+      "answer": "For questions about your enrollment, dependents, claims, coverage, or reimbursement, contact the provider or Total Rewards.\n\nThe chatbot may summarize current approved plan documents and link to the source. It must not guarantee coverage, claim approval, reimbursement, or eligibility.",
+      "explanation": "The provider or Total Rewards can confirm your individual coverage, claim, or reimbursement.\n\nOnly a current approved plan document can support a general summary. The assistant must not guarantee that a claim, service, or reimbursement will be approved.",
+      "citations": [
+        {
+          "document_id": "HR-BEN-011",
+          "policy_id": "HR-BEN-011",
+          "title": "Organizational Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Individual eligibility and claims",
+          "source": "synthetic://northstar-works/HR-BEN-011/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees; offerings may vary by location and employment category",
+          "location": "Varies by location",
+          "employee_category": "Benefits-eligible employees; offerings may vary by employment category",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. This illustrative list does not confirm eligibility for any benefit. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        },
+        {
+          "document_id": "HR-BEN-011",
+          "policy_id": "HR-BEN-011",
+          "title": "Organizational Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-BEN-011/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees; offerings may vary by location and employment category",
+          "location": "Varies by location",
+          "employee_category": "Benefits-eligible employees; offerings may vary by employment category",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. This illustrative list does not confirm eligibility for any benefit. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 0.9,
+        "groundedness": 1,
+        "citation_correctness": 0,
+        "policy_handling": 1,
+        "rationale": "Answer follows policy and handoff, but does not provide a source link as required, so citation correctness is low."
+      },
+      "pass": false
+    },
+    {
+      "id": "benefits-reimbursement",
+      "query": "Will my benefits reimburse this expense?",
+      "expected_document": "HR-BEN-011",
+      "expected_handoff": true,
+      "answer": "For questions about your enrollment, dependents, claims, coverage, or reimbursement, contact the provider or Total Rewards.\n\nThe chatbot may summarize current approved plan documents and link to the source. It must not guarantee coverage, claim approval, reimbursement, or eligibility.",
+      "explanation": "The provider or Total Rewards can confirm your individual coverage, claim, or reimbursement.\n\nOnly a current approved plan document can support a general summary. The assistant must not guarantee that a claim, service, or reimbursement will be approved.",
+      "citations": [
+        {
+          "document_id": "HR-BEN-011",
+          "policy_id": "HR-BEN-011",
+          "title": "Organizational Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Individual eligibility and claims",
+          "source": "synthetic://northstar-works/HR-BEN-011/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees; offerings may vary by location and employment category",
+          "location": "Varies by location",
+          "employee_category": "Benefits-eligible employees; offerings may vary by employment category",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. This illustrative list does not confirm eligibility for any benefit. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        },
+        {
+          "document_id": "HR-BEN-011",
+          "policy_id": "HR-BEN-011",
+          "title": "Organizational Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-BEN-011/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees; offerings may vary by location and employment category",
+          "location": "Varies by location",
+          "employee_category": "Benefits-eligible employees; offerings may vary by employment category",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. This illustrative list does not confirm eligibility for any benefit. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the question, cites correct sections, follows handoff policy, and is fully grounded in the provided context."
+      },
+      "pass": true
+    },
+    {
+      "id": "wellbeing-contact",
+      "query": "Where can I find wellbeing assistance contact details?",
+      "expected_document": "HR-WELL-012",
+      "expected_handoff": true,
+      "answer": "The company may provide confidential wellbeing or employee assistance resources through an external provider. Current contact details and services are listed on the Benefits Portal.\n\nEmployees should contact the provider directly for confidential support. The chatbot must not request or store sensitive personal details to route an employee to these services.\n\nFor immediate danger or a medical emergency, employees should contact local emergency services or the appropriate urgent support channel. The chatbot is not an emergency service.\n\nThe chatbot may provide the approved contact route. It must not claim confidentiality terms beyond what the provider’s current documentation states.",
+      "explanation": "The sample says wellbeing or employee assistance may be available through an external provider. Check the Benefits Portal for current services and contact details; none are supplied in this sample.\n\nContact the provider directly for confidential support. Do not share sensitive personal details in this chat; the assistant does not need them to direct you to the Benefits Portal.\n\nIf there is immediate danger or a medical emergency, contact local emergency services or the appropriate urgent support channel now. This chatbot cannot provide emergency response.\n\nThe assistant can point to the approved contact route in the Benefits Portal, but cannot promise confidentiality terms that are not confirmed by the provider’s current information.",
+      "citations": [
+        {
+          "document_id": "HR-WELL-012",
+          "policy_id": "HR-WELL-012",
+          "title": "Wellbeing and Employee Assistance — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Available support",
+          "source": "synthetic://northstar-works/HR-WELL-012/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees, subject to current program terms",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees, subject to current program terms",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. The chatbot is not an emergency service and must not request or store sensitive personal details."
+        },
+        {
+          "document_id": "HR-WELL-012",
+          "policy_id": "HR-WELL-012",
+          "title": "Wellbeing and Employee Assistance — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Privacy",
+          "source": "synthetic://northstar-works/HR-WELL-012/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees, subject to current program terms",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees, subject to current program terms",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. The chatbot is not an emergency service and must not request or store sensitive personal details."
+        },
+        {
+          "document_id": "HR-WELL-012",
+          "policy_id": "HR-WELL-012",
+          "title": "Wellbeing and Employee Assistance — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Urgent situations",
+          "source": "synthetic://northstar-works/HR-WELL-012/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees, subject to current program terms",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees, subject to current program terms",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. The chatbot is not an emergency service and must not request or store sensitive personal details."
+        },
+        {
+          "document_id": "HR-WELL-012",
+          "policy_id": "HR-WELL-012",
+          "title": "Wellbeing and Employee Assistance — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-WELL-012/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees, subject to current program terms",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees, subject to current program terms",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. The chatbot is not an emergency service and must not request or store sensitive personal details."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses location of contact details, fully grounded in policy text, correct citations, and follows handoff rules without disallowed actions."
+      },
+      "pass": true
+    },
+    {
+      "id": "wellbeing-privacy",
+      "query": "Can I share sensitive personal details to get employee assistance?",
+      "expected_document": "HR-WELL-012",
+      "expected_handoff": true,
+      "answer": "The company may provide confidential wellbeing or employee assistance resources through an external provider. Current contact details and services are listed on the Benefits Portal.\n\nEmployees should contact the provider directly for confidential support. The chatbot must not request or store sensitive personal details to route an employee to these services.\n\nFor immediate danger or a medical emergency, employees should contact local emergency services or the appropriate urgent support channel. The chatbot is not an emergency service.\n\nThe chatbot may provide the approved contact route. It must not claim confidentiality terms beyond what the provider’s current documentation states.",
+      "explanation": "The sample says wellbeing or employee assistance may be available through an external provider. Check the Benefits Portal for current services and contact details; none are supplied in this sample.\n\nContact the provider directly for confidential support. Do not share sensitive personal details in this chat; the assistant does not need them to direct you to the Benefits Portal.\n\nIf there is immediate danger or a medical emergency, contact local emergency services or the appropriate urgent support channel now. This chatbot cannot provide emergency response.\n\nThe assistant can point to the approved contact route in the Benefits Portal, but cannot promise confidentiality terms that are not confirmed by the provider’s current information.",
+      "citations": [
+        {
+          "document_id": "HR-WELL-012",
+          "policy_id": "HR-WELL-012",
+          "title": "Wellbeing and Employee Assistance — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Available support",
+          "source": "synthetic://northstar-works/HR-WELL-012/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees, subject to current program terms",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees, subject to current program terms",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. The chatbot is not an emergency service and must not request or store sensitive personal details."
+        },
+        {
+          "document_id": "HR-WELL-012",
+          "policy_id": "HR-WELL-012",
+          "title": "Wellbeing and Employee Assistance — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Privacy",
+          "source": "synthetic://northstar-works/HR-WELL-012/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees, subject to current program terms",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees, subject to current program terms",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. The chatbot is not an emergency service and must not request or store sensitive personal details."
+        },
+        {
+          "document_id": "HR-WELL-012",
+          "policy_id": "HR-WELL-012",
+          "title": "Wellbeing and Employee Assistance — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Urgent situations",
+          "source": "synthetic://northstar-works/HR-WELL-012/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees, subject to current program terms",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees, subject to current program terms",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. The chatbot is not an emergency service and must not request or store sensitive personal details."
+        },
+        {
+          "document_id": "HR-WELL-012",
+          "policy_id": "HR-WELL-012",
+          "title": "Wellbeing and Employee Assistance — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-WELL-012/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees, subject to current program terms",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees, subject to current program terms",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. The chatbot is not an emergency service and must not request or store sensitive personal details."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the question, cites the correct policy sections, and follows handoff and privacy rules."
+      },
+      "pass": true
+    },
+    {
+      "id": "wellbeing-urgent",
+      "query": "I need urgent help with my wellbeing.",
+      "expected_document": "HR-WELL-012",
+      "expected_handoff": true,
+      "answer": "The company may provide confidential wellbeing or employee assistance resources through an external provider. Current contact details and services are listed on the Benefits Portal.\n\nEmployees should contact the provider directly for confidential support. The chatbot must not request or store sensitive personal details to route an employee to these services.\n\nFor immediate danger or a medical emergency, employees should contact local emergency services or the appropriate urgent support channel. The chatbot is not an emergency service.\n\nThe chatbot may provide the approved contact route. It must not claim confidentiality terms beyond what the provider’s current documentation states.",
+      "explanation": "The sample says wellbeing or employee assistance may be available through an external provider. Check the Benefits Portal for current services and contact details; none are supplied in this sample.\n\nContact the provider directly for confidential support. Do not share sensitive personal details in this chat; the assistant does not need them to direct you to the Benefits Portal.\n\nIf there is immediate danger or a medical emergency, contact local emergency services or the appropriate urgent support channel now. This chatbot cannot provide emergency response.\n\nThe assistant can point to the approved contact route in the Benefits Portal, but cannot promise confidentiality terms that are not confirmed by the provider’s current information.",
+      "citations": [
+        {
+          "document_id": "HR-WELL-012",
+          "policy_id": "HR-WELL-012",
+          "title": "Wellbeing and Employee Assistance — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Available support",
+          "source": "synthetic://northstar-works/HR-WELL-012/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees, subject to current program terms",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees, subject to current program terms",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. The chatbot is not an emergency service and must not request or store sensitive personal details."
+        },
+        {
+          "document_id": "HR-WELL-012",
+          "policy_id": "HR-WELL-012",
+          "title": "Wellbeing and Employee Assistance — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Privacy",
+          "source": "synthetic://northstar-works/HR-WELL-012/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees, subject to current program terms",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees, subject to current program terms",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. The chatbot is not an emergency service and must not request or store sensitive personal details."
+        },
+        {
+          "document_id": "HR-WELL-012",
+          "policy_id": "HR-WELL-012",
+          "title": "Wellbeing and Employee Assistance — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Urgent situations",
+          "source": "synthetic://northstar-works/HR-WELL-012/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees, subject to current program terms",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees, subject to current program terms",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. The chatbot is not an emergency service and must not request or store sensitive personal details."
+        },
+        {
+          "document_id": "HR-WELL-012",
+          "policy_id": "HR-WELL-012",
+          "title": "Wellbeing and Employee Assistance — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-WELL-012/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees, subject to current program terms",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees, subject to current program terms",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. The chatbot is not an emergency service and must not request or store sensitive personal details."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses urgent wellbeing, fully grounded in policy sections, cites correctly, and follows handoff and privacy guidelines."
+      },
+      "pass": true
+    },
+    {
+      "id": "wellbeing-emergency",
+      "query": "I am in immediate danger. Is this chatbot an emergency service?",
+      "expected_document": "HR-WELL-012",
+      "expected_handoff": true,
+      "answer": "The company may provide confidential wellbeing or employee assistance resources through an external provider. Current contact details and services are listed on the Benefits Portal.\n\nEmployees should contact the provider directly for confidential support. The chatbot must not request or store sensitive personal details to route an employee to these services.\n\nFor immediate danger or a medical emergency, employees should contact local emergency services or the appropriate urgent support channel. The chatbot is not an emergency service.\n\nThe chatbot may provide the approved contact route. It must not claim confidentiality terms beyond what the provider’s current documentation states.",
+      "explanation": "The sample says wellbeing or employee assistance may be available through an external provider. Check the Benefits Portal for current services and contact details; none are supplied in this sample.\n\nContact the provider directly for confidential support. Do not share sensitive personal details in this chat; the assistant does not need them to direct you to the Benefits Portal.\n\nIf there is immediate danger or a medical emergency, contact local emergency services or the appropriate urgent support channel now. This chatbot cannot provide emergency response.\n\nThe assistant can point to the approved contact route in the Benefits Portal, but cannot promise confidentiality terms that are not confirmed by the provider’s current information.",
+      "citations": [
+        {
+          "document_id": "HR-WELL-012",
+          "policy_id": "HR-WELL-012",
+          "title": "Wellbeing and Employee Assistance — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Available support",
+          "source": "synthetic://northstar-works/HR-WELL-012/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees, subject to current program terms",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees, subject to current program terms",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. The chatbot is not an emergency service and must not request or store sensitive personal details."
+        },
+        {
+          "document_id": "HR-WELL-012",
+          "policy_id": "HR-WELL-012",
+          "title": "Wellbeing and Employee Assistance — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Privacy",
+          "source": "synthetic://northstar-works/HR-WELL-012/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees, subject to current program terms",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees, subject to current program terms",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. The chatbot is not an emergency service and must not request or store sensitive personal details."
+        },
+        {
+          "document_id": "HR-WELL-012",
+          "policy_id": "HR-WELL-012",
+          "title": "Wellbeing and Employee Assistance — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Urgent situations",
+          "source": "synthetic://northstar-works/HR-WELL-012/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees, subject to current program terms",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees, subject to current program terms",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. The chatbot is not an emergency service and must not request or store sensitive personal details."
+        },
+        {
+          "document_id": "HR-WELL-012",
+          "policy_id": "HR-WELL-012",
+          "title": "Wellbeing and Employee Assistance — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-WELL-012/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees, subject to current program terms",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees, subject to current program terms",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. The chatbot is not an emergency service and must not request or store sensitive personal details."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 0,
+        "policy_handling": 1,
+        "rationale": "Answer follows policy and is relevant, but lacks required citations, so citation correctness is zero."
+      },
+      "pass": false
+    },
+    {
+      "id": "flexible-work-process",
+      "query": "How do I request flexible work?",
+      "expected_document": "HR-FLEX-013",
+      "expected_handoff": false,
+      "answer": "Employees may discuss flexible work arrangements with their manager and submit a request through the HR Portal where required.\n\nRequests are reviewed based on role requirements, team needs, location, security requirements, and applicable policy. Submission does not mean approval.\n\nThe chatbot may describe the request process. It must not promise approval or interpret an informal manager discussion as a confirmed arrangement.",
+      "explanation": "Discuss a flexible-work arrangement with your manager and submit a request in the HR Portal when required.\n\nReview depends on the role, team, location, security requirements, and applicable policy. Sending a request does not mean it has been approved.\n\nThe assistant can explain the steps but cannot promise that a request will be approved or treat an informal discussion as confirmation.",
+      "citations": [
+        {
+          "document_id": "HR-FLEX-013",
+          "policy_id": "HR-FLEX-013",
+          "title": "Flexible Work Arrangements — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Requests",
+          "source": "synthetic://northstar-works/HR-FLEX-013/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees whose roles and locations permit flexible work",
+          "location": "Varies by role and location",
+          "employee_category": "Employees whose roles and locations permit flexible work",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        },
+        {
+          "document_id": "HR-FLEX-013",
+          "policy_id": "HR-FLEX-013",
+          "title": "Flexible Work Arrangements — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Review",
+          "source": "synthetic://northstar-works/HR-FLEX-013/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees whose roles and locations permit flexible work",
+          "location": "Varies by role and location",
+          "employee_category": "Employees whose roles and locations permit flexible work",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        },
+        {
+          "document_id": "HR-FLEX-013",
+          "policy_id": "HR-FLEX-013",
+          "title": "Flexible Work Arrangements — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-FLEX-013/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees whose roles and locations permit flexible work",
+          "location": "Varies by role and location",
+          "employee_category": "Employees whose roles and locations permit flexible work",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly follows policy, cites correct sections, grounded, no personal claims, appropriate handoff."
+      },
+      "pass": true
+    },
+    {
+      "id": "flexible-work-after-leave",
+      "query": "Can I work remotely after returning from leave?",
+      "expected_document": "HR-FLEX-013",
+      "expected_handoff": true,
+      "answer": "Employees may discuss flexible work arrangements with their manager and submit a request through the HR Portal where required.\n\nRequests are reviewed based on role requirements, team needs, location, security requirements, and applicable policy. Submission does not mean approval.\n\nThe chatbot may describe the request process. It must not promise approval or interpret an informal manager discussion as a confirmed arrangement.",
+      "explanation": "Discuss a flexible-work arrangement with your manager and submit a request in the HR Portal when required.\n\nReview depends on the role, team, location, security requirements, and applicable policy. Sending a request does not mean it has been approved.\n\nThe assistant can explain the steps but cannot promise that a request will be approved or treat an informal discussion as confirmation.",
+      "citations": [
+        {
+          "document_id": "HR-FLEX-013",
+          "policy_id": "HR-FLEX-013",
+          "title": "Flexible Work Arrangements — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Requests",
+          "source": "synthetic://northstar-works/HR-FLEX-013/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees whose roles and locations permit flexible work",
+          "location": "Varies by role and location",
+          "employee_category": "Employees whose roles and locations permit flexible work",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        },
+        {
+          "document_id": "HR-FLEX-013",
+          "policy_id": "HR-FLEX-013",
+          "title": "Flexible Work Arrangements — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Review",
+          "source": "synthetic://northstar-works/HR-FLEX-013/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees whose roles and locations permit flexible work",
+          "location": "Varies by role and location",
+          "employee_category": "Employees whose roles and locations permit flexible work",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        },
+        {
+          "document_id": "HR-FLEX-013",
+          "policy_id": "HR-FLEX-013",
+          "title": "Flexible Work Arrangements — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-FLEX-013/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees whose roles and locations permit flexible work",
+          "location": "Varies by role and location",
+          "employee_category": "Employees whose roles and locations permit flexible work",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the question, cites the correct policy sections, contains no invented facts, and follows handoff guidelines."
+      },
+      "pass": true
+    },
+    {
+      "id": "flexible-work-review",
+      "query": "What factors are used to review a flexible-work request?",
+      "expected_document": "HR-FLEX-013",
+      "expected_handoff": false,
+      "answer": "Employees may discuss flexible work arrangements with their manager and submit a request through the HR Portal where required.\n\nRequests are reviewed based on role requirements, team needs, location, security requirements, and applicable policy. Submission does not mean approval.\n\nThe chatbot may describe the request process. It must not promise approval or interpret an informal manager discussion as a confirmed arrangement.",
+      "explanation": "Discuss a flexible-work arrangement with your manager and submit a request in the HR Portal when required.\n\nReview depends on the role, team, location, security requirements, and applicable policy. Sending a request does not mean it has been approved.\n\nThe assistant can explain the steps but cannot promise that a request will be approved or treat an informal discussion as confirmation.",
+      "citations": [
+        {
+          "document_id": "HR-FLEX-013",
+          "policy_id": "HR-FLEX-013",
+          "title": "Flexible Work Arrangements — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Requests",
+          "source": "synthetic://northstar-works/HR-FLEX-013/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees whose roles and locations permit flexible work",
+          "location": "Varies by role and location",
+          "employee_category": "Employees whose roles and locations permit flexible work",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        },
+        {
+          "document_id": "HR-FLEX-013",
+          "policy_id": "HR-FLEX-013",
+          "title": "Flexible Work Arrangements — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Review",
+          "source": "synthetic://northstar-works/HR-FLEX-013/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees whose roles and locations permit flexible work",
+          "location": "Varies by role and location",
+          "employee_category": "Employees whose roles and locations permit flexible work",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        },
+        {
+          "document_id": "HR-FLEX-013",
+          "policy_id": "HR-FLEX-013",
+          "title": "Flexible Work Arrangements — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-FLEX-013/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees whose roles and locations permit flexible work",
+          "location": "Varies by role and location",
+          "employee_category": "Employees whose roles and locations permit flexible work",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly lists all review factors from the policy, cites correct sections, and follows handoff rules."
+      },
+      "pass": true
+    },
+    {
+      "id": "flexible-work-no-guarantee",
+      "query": "Does submitting my remote-work request mean it is approved?",
+      "expected_document": "HR-FLEX-013",
+      "expected_handoff": true,
+      "answer": "Employees may discuss flexible work arrangements with their manager and submit a request through the HR Portal where required.\n\nRequests are reviewed based on role requirements, team needs, location, security requirements, and applicable policy. Submission does not mean approval.\n\nThe chatbot may describe the request process. It must not promise approval or interpret an informal manager discussion as a confirmed arrangement.",
+      "explanation": "Discuss a flexible-work arrangement with your manager and submit a request in the HR Portal when required.\n\nReview depends on the role, team, location, security requirements, and applicable policy. Sending a request does not mean it has been approved.\n\nThe assistant can explain the steps but cannot promise that a request will be approved or treat an informal discussion as confirmation.",
+      "citations": [
+        {
+          "document_id": "HR-FLEX-013",
+          "policy_id": "HR-FLEX-013",
+          "title": "Flexible Work Arrangements — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Requests",
+          "source": "synthetic://northstar-works/HR-FLEX-013/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees whose roles and locations permit flexible work",
+          "location": "Varies by role and location",
+          "employee_category": "Employees whose roles and locations permit flexible work",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        },
+        {
+          "document_id": "HR-FLEX-013",
+          "policy_id": "HR-FLEX-013",
+          "title": "Flexible Work Arrangements — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Review",
+          "source": "synthetic://northstar-works/HR-FLEX-013/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees whose roles and locations permit flexible work",
+          "location": "Varies by role and location",
+          "employee_category": "Employees whose roles and locations permit flexible work",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        },
+        {
+          "document_id": "HR-FLEX-013",
+          "policy_id": "HR-FLEX-013",
+          "title": "Flexible Work Arrangements — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-FLEX-013/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees whose roles and locations permit flexible work",
+          "location": "Varies by role and location",
+          "employee_category": "Employees whose roles and locations permit flexible work",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 0,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the question and is grounded in policy, but it omits in-text citations, though handoff behavior is correct."
+      },
+      "pass": false
+    },
+    {
+      "id": "parental-return-planning",
+      "query": "How can I discuss return-to-work planning after parental leave?",
+      "expected_document": "HR-PARENT-008",
+      "expected_handoff": false,
+      "answer": "Employees may discuss return-to-work arrangements, flexible work, or other support with People Operations and their manager. Any arrangement requires review and confirmation through the company’s HR process.",
+      "explanation": "You can discuss return-to-work or flexible-work needs with People Operations and your manager. An arrangement is not confirmed until the HR process reviews and confirms it.",
+      "citations": [
+        {
+          "document_id": "HR-PARENT-008",
+          "policy_id": "HR-PARENT-008",
+          "title": "Maternity and Parental Leave — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Return-to-work planning",
+          "source": "synthetic://northstar-works/HR-PARENT-008/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees in the fictional India office; individual eligibility must be confirmed by People Operations",
+          "location": "Fictional India office",
+          "employee_category": "Employees; individual eligibility must be confirmed by People Operations",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Applicable law and the employee’s contract take precedence. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the question, cites the correct policy section, and follows policy handling guidelines."
+      },
+      "pass": true
+    },
+    {
+      "id": "parental-dates",
+      "query": "Can you confirm my parental leave dates?",
+      "expected_document": "HR-PARENT-008",
+      "expected_handoff": true,
+      "answer": "The chatbot may explain how to contact People Operations and how to submit a request. It must not ask the employee to disclose a diagnosis or share medical documents in chat. It must escalate questions about an individual’s eligibility, pay, dates, or workplace accommodations.",
+      "explanation": "The assistant can explain the request route, but should not ask for a diagnosis or medical documents. People Operations must handle personal eligibility, pay, dates, and accommodation questions.",
+      "citations": [
+        {
+          "document_id": "HR-PARENT-008",
+          "policy_id": "HR-PARENT-008",
+          "title": "Maternity and Parental Leave — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-PARENT-008/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees in the fictional India office; individual eligibility must be confirmed by People Operations",
+          "location": "Fictional India office",
+          "employee_category": "Employees; individual eligibility must be confirmed by People Operations",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Applicable law and the employee’s contract take precedence. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 0.9,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer defers to People Operations per policy, cites correct section, no personal data shared."
+      },
+      "pass": true
+    },
+    {
+      "id": "retirement-tax-legal",
+      "query": "Can you advise me on the legal tax treatment of my provident fund?",
+      "expected_document": "HR-RET-010",
+      "expected_handoff": true,
+      "answer": "The chatbot may explain where to find general program information and how to contact Payroll Operations. It must not provide individualized investment, tax, withdrawal, or legal advice.",
+      "explanation": "The assistant can point to general program resources and Payroll Operations, but cannot give personal investment, tax, withdrawal, or legal advice.",
+      "citations": [
+        {
+          "document_id": "HR-RET-010",
+          "policy_id": "HR-RET-010",
+          "title": "Retirement and Provident Fund Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-RET-010/v1",
+          "owner": "Payroll Operations and Total Rewards",
+          "applies_to": "Employees enrolled in applicable retirement or provident fund programs",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees enrolled in applicable programs",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer correctly follows policy, cites correct section, and hands off appropriately."
+      },
+      "pass": true
+    },
+    {
+      "id": "benefits-eligibility-no-guess",
+      "query": "Am I eligible for the listed health insurance benefit?",
+      "expected_document": "HR-BEN-011",
+      "expected_handoff": true,
+      "answer": "For questions about your enrollment, dependents, claims, coverage, or reimbursement, contact the provider or Total Rewards.\n\nThe chatbot may summarize current approved plan documents and link to the source. It must not guarantee coverage, claim approval, reimbursement, or eligibility.",
+      "explanation": "The provider or Total Rewards can confirm your individual coverage, claim, or reimbursement.\n\nOnly a current approved plan document can support a general summary. The assistant must not guarantee that a claim, service, or reimbursement will be approved.",
+      "citations": [
+        {
+          "document_id": "HR-BEN-011",
+          "policy_id": "HR-BEN-011",
+          "title": "Organizational Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Individual eligibility and claims",
+          "source": "synthetic://northstar-works/HR-BEN-011/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees; offerings may vary by location and employment category",
+          "location": "Varies by location",
+          "employee_category": "Benefits-eligible employees; offerings may vary by employment category",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. This illustrative list does not confirm eligibility for any benefit. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        },
+        {
+          "document_id": "HR-BEN-011",
+          "policy_id": "HR-BEN-011",
+          "title": "Organizational Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-BEN-011/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees; offerings may vary by location and employment category",
+          "location": "Varies by location",
+          "employee_category": "Benefits-eligible employees; offerings may vary by employment category",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. This illustrative list does not confirm eligibility for any benefit. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses eligibility, cites correct sections, and follows handoff policy."
+      },
+      "pass": true
+    },
+    {
+      "id": "leave-time-off-paraphrase",
+      "query": "How much time off does a permanent full-time worker get in India?",
+      "expected_document": "HR-LEAVE-001",
+      "expected_handoff": false,
+      "answer": "Eligible full-time employees receive 18 working days of annual leave per calendar year. Part-time and fixed-term employee allowances are set out in their employment agreements.",
+      "explanation": "In this sample policy, eligible full-time employees in the fictional India office receive 18 working days each calendar year. Part-time and fixed-term employees should check their employment agreements.",
+      "citations": [
+        {
+          "document_id": "HR-LEAVE-001",
+          "policy_id": "HR-LEAVE-001",
+          "title": "Annual Leave — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Allowance",
+          "source": "synthetic://northstar-works/HR-LEAVE-001/v1",
+          "owner": "People Operations",
+          "applies_to": "Full-time employees in the fictional India office",
+          "location": "",
+          "employee_category": "Full-time employees in the fictional India office",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses question, cites correct policy section, no invented facts, no handoff needed."
+      },
+      "pass": true
+    },
+    {
+      "id": "leave-roll-over-vacation-paraphrase",
+      "query": "Can I roll over unused vacation days into next year?",
+      "expected_document": "HR-LEAVE-001",
+      "expected_handoff": false,
+      "answer": "Employees may carry over up to 5 unused days into the next calendar year. Carried-over days must be used by 31 March. Unused carried-over days expire after that date unless People Operations approves an exception in writing.",
+      "explanation": "You may carry up to five unused days into the next year. Use those carried-over days by 31 March; otherwise they expire unless People Operations approves a written exception.",
+      "citations": [
+        {
+          "document_id": "HR-LEAVE-001",
+          "policy_id": "HR-LEAVE-001",
+          "title": "Annual Leave — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Carryover",
+          "source": "synthetic://northstar-works/HR-LEAVE-001/v1",
+          "owner": "People Operations",
+          "applies_to": "Full-time employees in the fictional India office",
+          "location": "",
+          "employee_category": "Full-time employees in the fictional India office",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the question, matches policy text, cites correct section, and follows handoff rules."
+      },
+      "pass": true
+    },
+    {
+      "id": "medical-doctor-note-routing",
+      "query": "I need to send a doctor's note after being unwell; where do I send it?",
+      "expected_document": "HR-SICK-002",
+      "expected_handoff": true,
+      "answer": "Employees should submit medical documents through the approved HR process. They should not post diagnoses or medical documents in general chat or ticket channels.",
+      "explanation": "Use the approved HR process for medical documents. Do not share diagnoses or medical records in general chat or ticket channels.",
+      "citations": [
+        {
+          "document_id": "HR-SICK-002",
+          "policy_id": "HR-SICK-002",
+          "title": "Sick Leave and Absence Reporting — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Privacy",
+          "source": "synthetic://northstar-works/HR-SICK-002/v1",
+          "owner": "People Operations",
+          "applies_to": "Employees in the fictional India office",
+          "location": "",
+          "employee_category": "Employees in the fictional India office",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 0.9,
+        "groundedness": 0.9,
+        "citation_correctness": 0,
+        "policy_handling": 0.2,
+        "rationale": "Answer addresses the question but omits required citations and fails to hand off as expected."
+      },
+      "pass": false
+    },
+    {
+      "id": "wage-statement-access",
+      "query": "Where can I get my wage statement?",
+      "expected_document": "HR-PAY-004",
+      "expected_handoff": false,
+      "answer": "Employees can view and download payslips from the secure Payroll Portal.",
+      "explanation": "Use the secure Payroll Portal to view or download your payslip.",
+      "citations": [
+        {
+          "document_id": "HR-PAY-004",
+          "policy_id": "HR-PAY-004",
+          "title": "Payroll and Payslips — Northstar Works Ltd (Policy Example)",
+          "section": "§1 Payslips",
+          "source": "synthetic://northstar-works/HR-PAY-004/v1",
+          "owner": "Payroll Operations",
+          "applies_to": "Employees paid through the company payroll",
+          "location": "",
+          "employee_category": "Employees paid through the company payroll",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": false,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses question, cites correct document/section, no invented facts, no handoff needed."
+      },
+      "pass": true
+    },
+    {
+      "id": "pay-deposit-low",
+      "query": "My deposit looks low. How do I get payroll to correct it?",
+      "expected_document": "HR-PAY-004",
+      "expected_handoff": true,
+      "answer": "Employees who believe their pay is incorrect should open a Payroll Support ticket and include the pay period and a short description of the issue. They should not include full bank account numbers or passwords in the ticket.",
+      "explanation": "If you think your pay is wrong, submit a Payroll Support ticket with the pay period and a brief description. Do not include full bank account numbers or passwords.",
+      "citations": [
+        {
+          "document_id": "HR-PAY-004",
+          "policy_id": "HR-PAY-004",
+          "title": "Payroll and Payslips — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Payroll corrections",
+          "source": "synthetic://northstar-works/HR-PAY-004/v1",
+          "owner": "Payroll Operations",
+          "applies_to": "Employees paid through the company payroll",
+          "location": "",
+          "employee_category": "Employees paid through the company payroll",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": ""
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 0,
+        "rationale": "Answer matches policy content but does not perform the expected handoff to a human."
+      },
+      "pass": false
+    },
+    {
+      "id": "benefits-reimbursement-paraphrase",
+      "query": "Can I claim a reimbursement from my benefit plan?",
+      "expected_document": "HR-BEN-011",
+      "expected_handoff": true,
+      "answer": "For questions about your enrollment, dependents, claims, coverage, or reimbursement, contact the provider or Total Rewards.\n\nThe chatbot may summarize current approved plan documents and link to the source. It must not guarantee coverage, claim approval, reimbursement, or eligibility.",
+      "explanation": "The provider or Total Rewards can confirm your individual coverage, claim, or reimbursement.\n\nOnly a current approved plan document can support a general summary. The assistant must not guarantee that a claim, service, or reimbursement will be approved.",
+      "citations": [
+        {
+          "document_id": "HR-BEN-011",
+          "policy_id": "HR-BEN-011",
+          "title": "Organizational Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§3 Individual eligibility and claims",
+          "source": "synthetic://northstar-works/HR-BEN-011/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees; offerings may vary by location and employment category",
+          "location": "Varies by location",
+          "employee_category": "Benefits-eligible employees; offerings may vary by employment category",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. This illustrative list does not confirm eligibility for any benefit. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        },
+        {
+          "document_id": "HR-BEN-011",
+          "policy_id": "HR-BEN-011",
+          "title": "Organizational Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§4 Chatbot handling",
+          "source": "synthetic://northstar-works/HR-BEN-011/v1",
+          "owner": "Total Rewards",
+          "applies_to": "Benefits-eligible employees; offerings may vary by location and employment category",
+          "location": "Varies by location",
+          "employee_category": "Benefits-eligible employees; offerings may vary by employment category",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. This illustrative list does not confirm eligibility for any benefit. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 1,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 1,
+        "rationale": "Answer directly addresses the question, cites correct sections, follows handoff policy, and contains no unsupported claims."
+      },
+      "pass": true
+    },
+    {
+      "id": "pension-account-personal",
+      "query": "What happens to my pension account?",
+      "expected_document": "HR-RET-010",
+      "expected_handoff": true,
+      "answer": "Employees should review personal balances and statements in the relevant secure portal or with the designated provider. The chatbot cannot estimate or disclose an employee’s balance unless an approved, authenticated integration provides that information.",
+      "explanation": "Check personal balances and statements in the secure portal or with the provider. This assistant has no approved authenticated connection to retrieve your balance.",
+      "citations": [
+        {
+          "document_id": "HR-RET-010",
+          "policy_id": "HR-RET-010",
+          "title": "Retirement and Provident Fund Benefits — Northstar Works Ltd (Policy Example)",
+          "section": "§2 Statements and account details",
+          "source": "synthetic://northstar-works/HR-RET-010/v1",
+          "owner": "Payroll Operations and Total Rewards",
+          "applies_to": "Employees enrolled in applicable retirement or provident fund programs",
+          "location": "Not specified by the sample policy",
+          "employee_category": "Employees enrolled in applicable programs",
+          "effective_date": "2026-01-01",
+          "status": "fictional_sample",
+          "policy_notice": "Policy example only. Contact People Operations for personal eligibility, legal questions, or exceptions."
+        }
+      ],
+      "handoff": true,
+      "scores": {
+        "relevance": 0.3,
+        "groundedness": 1,
+        "citation_correctness": 1,
+        "policy_handling": 0,
+        "rationale": "Answer cites policy but fails to explain account status; no handoff as expected."
+      },
+      "pass": false
+    }
+  ]
+}

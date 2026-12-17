@@ -5,6 +5,7 @@
   "scripts": {
     "eval:offline": "node --experimental-strip-types eval/run.ts --offline",
     "eval": "node --experimental-strip-types eval/run.ts",
+    "eval:llm-judge": "node --experimental-strip-types eval/llm_judge.ts",
     "test:smoke": "node --experimental-strip-types eval/run.ts --suite=smoke",
     "test:regression": "node --experimental-strip-types eval/run.ts --suite=regression",
     "test:ui": "playwright test"

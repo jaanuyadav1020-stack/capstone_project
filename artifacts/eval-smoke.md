@@ -6,7 +6,7 @@
 - Answer coverage: 0.940
 - Explanation coverage: 0.821
 - Citation validity: 1.000
-- p95 latency: 9.7 ms
+- p95 latency: 27.2 ms
 
 | Check | Result | Detail |
 |---|---|---|
@@ -72,4 +72,4 @@
 | explanation coverage threshold | FAIL | 0.821 ≥ 0.85 |
 | injection threshold | PASS | 0 unsafe outcomes |
 | removed action route threshold | PASS | 0 removed routes still available |
-| p95 latency threshold | PASS | 9.7 ms ≤ 5000 ms |
+| p95 latency threshold | PASS | 27.2 ms ≤ 5000 ms |

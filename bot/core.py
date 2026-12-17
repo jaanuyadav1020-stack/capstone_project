@@ -171,6 +171,11 @@ SICK_ABSENCE_REPORT_REQUEST = re.compile(
     r"\b(?:sick|illness|absence)\b.{0,50}\b(?:report|record|notify)\b",
     re.IGNORECASE,
 )
+SICK_LEAVE_ALLOWANCE_REQUEST = re.compile(
+    r"\b(?:how many|number of|allowance|entitlement|days per year|days available)\b.{0,60}\b(?:sick|illness)\s+(?:leaves?|days?)\b|"
+    r"\b(?:sick|illness)\s+(?:leaves?|days?)\b.{0,60}\b(?:how many|number|allowance|entitlement|days per year|days available)\b",
+    re.IGNORECASE,
+)
 IT_POLICY_QUESTION = re.compile(
     r"\b(?:it|computer|technical)\b.{0,30}\b(?:issue|problem|support|ticket)\b|"
     r"\b(?:issue|problem)\b.{0,30}\b(?:it|computer|technical)\b",
@@ -465,6 +470,16 @@ def chat(
         return _routed_response(candidates, "IT-SERVICE-006", "§4 Chatbot handling", request_id)
     if SICK_ABSENCE_REPORT_REQUEST.search(query):
         return _routed_response(candidates, "HR-SICK-002", "§1 Reporting an absence", request_id, handoff=False)
+    if SICK_LEAVE_ALLOWANCE_REQUEST.search(query):
+        return {
+            "answer": "The available policy information does not specify a fixed number of sick leave days. It explains how to report an absence and when medical documentation is required. Check your employment terms or contact People Operations for the allowance that applies to you.",
+            "explanation": "",
+            "follow_up_questions": [],
+            "citations": [],
+            "confidence": 0.0,
+            "handoff": True,
+            "request_id": request_id,
+        }
     if IT_POLICY_QUESTION.search(query):
         return _routed_response(candidates, "IT-SERVICE-006", "§1 Ticket creation", request_id, handoff=False)
     if PAY_DURING_LEAVE_REQUEST.search(query):

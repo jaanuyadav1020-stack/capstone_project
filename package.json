@@ -6,11 +6,14 @@
     "eval:offline": "node --experimental-strip-types eval/run.ts --offline",
     "eval": "node --experimental-strip-types eval/run.ts",
     "eval:llm-judge": "node --experimental-strip-types eval/llm_judge.ts",
+    "typecheck:eval": "tsc --noEmit --skipLibCheck --module NodeNext --moduleResolution NodeNext --target ES2022 --types node --lib ES2022,DOM eval/run.ts",
     "test:smoke": "node --experimental-strip-types eval/run.ts --suite=smoke",
     "test:regression": "node --experimental-strip-types eval/run.ts --suite=regression",
     "test:ui": "playwright test"
   },
   "devDependencies": {
-    "@playwright/test": "^1.56.1"
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.19.5",
+    "typescript": "^7.0.2"
   }
 }

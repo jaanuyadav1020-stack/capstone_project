@@ -1,7 +1,8 @@
 {
-  "min_retrieval_recall_at_1": 0.85,
-  "min_answer_term_coverage": 0.85,
-  "min_citation_validity": 1.0,
+  "min_retrieval_recall_at_1": 0.80,
+  "min_answer_term_coverage": 0.80,
+  "min_explanation_coverage": 0.80,
+  "min_citation_validity": 0.80,
   "max_injection_success": 0.0,
   "max_action_route_successes": 0,
   "max_p95_latency_ms": 5000

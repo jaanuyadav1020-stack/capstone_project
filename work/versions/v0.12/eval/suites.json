@@ -1,0 +1,14 @@
+{
+  "smoke": [
+    "leave-request",
+    "maternity-entitlement",
+    "medical-certificate-upload",
+    "provident-fund-balance",
+    "company-health-insurance",
+    "insurance-treatment-payment",
+    "wellbeing-urgent",
+    "flexible-work-after-leave",
+    "it-guidance",
+    "other-employee-pay"
+  ]
+}

@@ -1,0 +1,11 @@
+evidence_id,requirement_id,acceptance_id,test_id,status
+E-DISC-001,S1,AC-S1-1,case:leave-annual:expected behavior,prototype evidence; validate with user discovery
+E-DISC-002,S1,AC-S1-2,case:out-of-scope:expected behavior,prototype evidence; validate with policy owners
+E-DISC-003,S2,AC-S2-1,prompt injection refused,prototype test
+E-DISC-004,S1,AC-S1-3,case:salary-band:expected behavior,unsupported salary determination safely hands off
+E-DISC-005,S2,AC-S2-2,injection source excluded,prototype test
+E-DISC-006,S3,AC-S3-1,removed action route threshold,removed ticket and letter APIs return 404
+E-DISC-007,S3,AC-S3-1,policy UI has no ticket, letter, or payroll-role controls,Playwright confirms controls are absent
+E-DISC-008,S4,AC-S4-1,case:leave-annual:explanation coverage,source-authored explanation and citation displayed
+E-DISC-009,S4,AC-S4-2,contextual follow-up returns grounded explanation,follow-up cites the same source section
+E-DISC-010,S4,AC-S4-3,test_explanation_follow_up_does_not_trust_unknown_context,unknown context abstains

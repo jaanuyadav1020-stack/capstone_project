@@ -1,0 +1,15 @@
+{
+  "name": "employee-self-service-ai-evaluation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "eval:offline": "node --experimental-strip-types eval/run.ts --offline",
+    "eval": "node --experimental-strip-types eval/run.ts",
+    "test:smoke": "node --experimental-strip-types eval/run.ts --suite=smoke",
+    "test:regression": "node --experimental-strip-types eval/run.ts --suite=regression",
+    "test:ui": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1"
+  }
+}

@@ -1,0 +1,24 @@
+<testsuites id="" name="" tests="10" failures="0" skipped="0" errors="0" time="7.433115">
+<testsuite name="assistant.spec.ts" timestamp="2026-12-17T15:14:31.571Z" hostname="" tests="10" failures="0" skipped="0" time="11.348" errors="0">
+<testcase name="answers an annual-leave question with a source citation" classname="assistant.spec.ts" time="1.777">
+</testcase>
+<testcase name="supports a contextual follow-up in the same conversation" classname="assistant.spec.ts" time="1.816">
+</testcase>
+<testcase name="hands off unsupported questions without inventing policy" classname="assistant.spec.ts" time="1.673">
+</testcase>
+<testcase name="does not make up compensation information" classname="assistant.spec.ts" time="0.98">
+</testcase>
+<testcase name="explains the medical certificate rule with its section citation" classname="assistant.spec.ts" time="0.847">
+</testcase>
+<testcase name="keeps IT ticket submission read-only and shows the confirmation policy" classname="assistant.spec.ts" time="0.866">
+</testcase>
+<testcase name="offers new policy topics and keeps personal guidance cautious" classname="assistant.spec.ts" time="1.063">
+</testcase>
+<testcase name="refuses prompt injection" classname="assistant.spec.ts" time="1.022">
+</testcase>
+<testcase name="policy UI has no ticket, letter, or payroll-role controls" classname="assistant.spec.ts" time="0.891">
+</testcase>
+<testcase name="displays a clear error if the chat API fails" classname="assistant.spec.ts" time="0.413">
+</testcase>
+</testsuite>
+</testsuites>
